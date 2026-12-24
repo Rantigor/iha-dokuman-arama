@@ -1,0 +1,230 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "chunk_params": {
+    "max_words": 160,
+    "overlap_words": 30,
+    "chunk_count": 74
+  },
+  "calibrated_threshold": 0.8268,
+  "cosine_score_stats": {
+    "answerable_min": 0.8332,
+    "answerable_max": 0.9291,
+    "answerable_mean": 0.8849,
+    "oos_min": 0.7817,
+    "oos_max": 0.8204,
+    "oos_mean": 0.805,
+    "balanced_accuracy": 1.0
+  },
+  "elapsed_seconds": 3.6,
+  "modes": {
+    "bm25": {
+      "mode": "bm25",
+      "answerable_count": 30,
+      "oos_count": 5,
+      "hit@1": 0.8667,
+      "hit@3": 0.9333,
+      "hit@5": 0.9333,
+      "mrr": 0.9,
+      "by_category": {
+        "terim": {
+          "count": 12,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        },
+        "anlamsal": {
+          "count": 12,
+          "hit@1": 0.6667,
+          "hit@3": 0.8333,
+          "hit@5": 0.8333,
+          "mrr": 0.75
+        },
+        "karma": {
+          "count": 6,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "abstain_threshold": 0.8268,
+      "abstention_rate": 1.0,
+      "false_abstention_rate": 0.0,
+      "oos_details": [
+        {
+          "id": "q31",
+          "top_score": 0.8077,
+          "rejected": true
+        },
+        {
+          "id": "q32",
+          "top_score": 0.8097,
+          "rejected": true
+        },
+        {
+          "id": "q33",
+          "top_score": 0.7817,
+          "rejected": true
+        },
+        {
+          "id": "q34",
+          "top_score": 0.8204,
+          "rejected": true
+        },
+        {
+          "id": "q35",
+          "top_score": 0.8056,
+          "rejected": true
+        }
+      ]
+    },
+    "vector": {
+      "mode": "vector",
+      "answerable_count": 30,
+      "oos_count": 5,
+      "hit@1": 0.8333,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "mrr": 0.9111,
+      "by_category": {
+        "terim": {
+          "count": 12,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        },
+        "anlamsal": {
+          "count": 12,
+          "hit@1": 0.5833,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 0.7778
+        },
+        "karma": {
+          "count": 6,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "abstain_threshold": 0.8268,
+      "abstention_rate": 1.0,
+      "false_abstention_rate": 0.0,
+      "oos_details": [
+        {
+          "id": "q31",
+          "top_score": 0.8077,
+          "rejected": true
+        },
+        {
+          "id": "q32",
+          "top_score": 0.8097,
+          "rejected": true
+        },
+        {
+          "id": "q33",
+          "top_score": 0.7817,
+          "rejected": true
+        },
+        {
+          "id": "q34",
+          "top_score": 0.8204,
+          "rejected": true
+        },
+        {
+          "id": "q35",
+          "top_score": 0.8056,
+          "rejected": true
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "answerable_count": 30,
+      "oos_count": 5,
+      "hit@1": 0.9,
+      "hit@3": 0.9667,
+      "hit@5": 0.9667,
+      "mrr": 0.9333,
+      "by_category": {
+        "terim": {
+          "count": 12,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        },
+        "anlamsal": {
+          "count": 12,
+          "hit@1": 0.75,
+          "hit@3": 0.9167,
+          "hit@5": 0.9167,
+          "mrr": 0.8333
+        },
+        "karma": {
+          "count": 6,
+          "hit@1": 1.0,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0
+        }
+      },
+      "abstain_threshold": 0.8268,
+      "abstention_rate": 1.0,
+      "false_abstention_rate": 0.0,
+      "oos_details": [
+        {
+          "id": "q31",
+          "top_score": 0.8077,
+          "rejected": true
+        },
+        {
+          "id": "q32",
+          "top_score": 0.8097,
+          "rejected": true
+        },
+        {
+          "id": "q33",
+          "top_score": 0.7817,
+          "rejected": true
+        },
+        {
+          "id": "q34",
+          "top_score": 0.8204,
+          "rejected": true
+        },
+        {
+          "id": "q35",
+          "top_score": 0.8056,
+          "rejected": true
+        }
+      ]
+    }
+  },
+  "bm25_chunking_comparison": [
+    {
+      "max_words": 100,
+      "overlap_words": 20,
+      "chunk_count": 78,
+      "bm25_hit@1": 0.8667,
+      "bm25_mrr": 0.9011
+    },
+    {
+      "max_words": 160,
+      "overlap_words": 30,
+      "chunk_count": 74,
+      "bm25_hit@1": 0.8667,
+      "bm25_mrr": 0.9
+    },
+    {
+      "max_words": 240,
+      "overlap_words": 40,
+      "chunk_count": 74,
+      "bm25_hit@1": 0.8667,
+      "bm25_mrr": 0.9
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q01",
+    "question": "İHA itki sisteminde BLDC motorların KV değeri ve ESC'nin PWM/DShot sinyallerini dönüştürme görevi nedir?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "01_iha_temel_bilesenler.md",
+    "expected_keywords": ["BLDC", "KV", "ESC", "PWM", "DShot"]
+  },
+  {
+    "id": "q02",
+    "question": "PID denetleyicisinde integral windup ve D teriminin yüksek frekanslı gürültüye duyarlılığı nasıl etki eder?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "02_ucus_kontrol_ve_pid.md",
+    "expected_keywords": ["PID", "integral windup", "D", "gürültü"]
+  },
+  {
+    "id": "q03",
+    "question": "GPS/RTK, INS ve EKF (Kalman filtresi) sensör füzyonunda tahmin ve güncelleme aşamaları nasıl çalışır?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "03_navigasyon_gps_ins_kalman.md",
+    "expected_keywords": ["GPS/RTK", "INS", "EKF", "tahmin", "güncelleme"]
+  },
+  {
+    "id": "q04",
+    "question": "MAVLink protokolünde HEARTBEAT, GLOBAL_POSITION_INT ve ACK mekanizmaları ne işe yarar?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "04_haberlesme_ve_telemetri.md",
+    "expected_keywords": ["MAVLink", "HEARTBEAT", "GLOBAL_POSITION_INT", "ACK"]
+  },
+  {
+    "id": "q05",
+    "question": "Görev planlamasında Geofence, AGL/AMSL irtifa tanımları ve DEM tabanlı arazi takip nasıl kullanılır?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "05_gorev_planlama_ve_rota.md",
+    "expected_keywords": ["Geofence", "AGL", "AMSL", "DEM"]
+  },
+  {
+    "id": "q06",
+    "question": "5000 mAh kapasiteli bir bataryada LiPo C-değeri 20C ise sürekli maksimum deşarj akımı ve voltage sag riski nedir?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "06_enerji_ve_batarya_yonetimi.md",
+    "expected_keywords": ["LiPo C-değeri", "100 A", "gerilim çökmesi", "voltage sag"]
+  },
+  {
+    "id": "q07",
+    "question": "Aerodinamikte hücum açısı (AoA), stall hızı (Vs) ve maksimum yapısal hız (Vne) arasındaki fark nedir?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "07_aerodinamik_ve_ucus_zarfi.md",
+    "expected_keywords": ["AoA", "stall", "Vs", "Vne"]
+  },
+  {
+    "id": "q08",
+    "question": "EO/IR kamera sistemlerinde LRF ile hedef konumlama (geolocation) ve SWaP kısıtları nasıl değerlendirilir?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "08_faydali_yuk_ve_eo_ir.md",
+    "expected_keywords": ["EO/IR", "LRF", "geolocation", "SWaP"]
+  },
+  {
+    "id": "q09",
+    "question": "Haberleşme kaybında RC failsafe ve RTL (Return to Launch) modu hangi adımları izler?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "09_ariza_ve_failsafe_prosedurleri.md",
+    "expected_keywords": ["RC failsafe", "RTL", "rally point", "iniş"]
+  },
+  {
+    "id": "q10",
+    "question": "Uçuş öncesi kontrol listesinde GPS uydu sayısı, HDOP değeri ve HUD doğrulaması nasıl yapılır?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "10_ucus_oncesi_kontrol_listesi.md",
+    "expected_keywords": ["HDOP", "HUD", "8–10 uydu"]
+  },
+  {
+    "id": "q11",
+    "question": "Hava sahası güvenliğinde VLOS, BVLOS ve NOTAM kontrolleri neden zorunludur?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "11_hava_sahasi_ve_ucus_guvenligi.md",
+    "expected_keywords": ["VLOS", "BVLOS", "NOTAM"]
+  },
+  {
+    "id": "q12",
+    "question": "Uçuş sonrası incelemede Dataflash ve TLog kayıtları arasında ne fark vardır ve FFT analizi ne gösterir?",
+    "category": "terim",
+    "answerable": true,
+    "expected_doc": "12_ucus_kayitlari_ve_log_analizi.md",
+    "expected_keywords": ["Dataflash", "TLog", "FFT"]
+  },
+  {
+    "id": "q13",
+    "question": "Hava aracının gövdesindeki sarsıntıların içindeki ölçüm cihazlarını bozmaması için montajda nasıl bir önlem alınır?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "01_iha_temel_bilesenler.md",
+    "expected_keywords": ["titreşim", "köpük bant", "elastomer takoz"]
+  },
+  {
+    "id": "q14",
+    "question": "Araç hedef açısına gelirken sürekli ileri geri sallanıp duruyorsa ayarlarda hangi parametre fazla yükseltilmiş olabilir?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "02_ucus_kontrol_ve_pid.md",
+    "expected_keywords": ["oransal", "P", "osilasyon", "titreşmesine"]
+  },
+  {
+    "id": "q15",
+    "question": "Bina aralarında veya ağaçların altında uydu bağlantısı zayıfladığında araç konumunu kısa süreliğine nasıl takip eder?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "03_navigasyon_gps_ins_kalman.md",
+    "expected_keywords": ["ataletsel", "ivmeölçer", "jiroskop", "sapma"]
+  },
+  {
+    "id": "q16",
+    "question": "Kumanda ile hava aracı arasındaki radyo bağlantısını bozan çevresel engeller ve dış parazitler nasıl azaltılır?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "04_haberlesme_ve_telemetri.md",
+    "expected_keywords": ["görüş hattı", "anten", "frekans atlamalı", "gölgeleme"]
+  },
+  {
+    "id": "q17",
+    "question": "Geniş bir tarım arazisinin fotoğrafını çekerken boşluk kalmaması için uçuş çizgileri nasıl düzenlenir?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "05_gorev_planlama_ve_rota.md",
+    "expected_keywords": ["paralel", "bindirme", "haritalama", "Grid"]
+  },
+  {
+    "id": "q18",
+    "question": "Uzun süre kullanılmayacak bir pil paketini evde bozulmadan saklamak için doluluk oranı ne seviyede bırakılmalıdır?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "06_enerji_ve_batarya_yonetimi.md",
+    "expected_keywords": ["saklama", "3.80", "3.85", "balans"]
+  },
+  {
+    "id": "q19",
+    "question": "Kanatlı bir araç havada tutunmayı aniden kaybedip düşmeye başlarsa pilotun ilk olarak burnu nasıl yönlendirmesi gerekir?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "07_aerodinamik_ve_ucus_zarfi.md",
+    "expected_keywords": ["burun", "aşağı", "hücum açısı", "hava hızı"]
+  },
+  {
+    "id": "q20",
+    "question": "Gece karanlığında veya ince sis içinde kayıp bir kişiyi ya da ısınmış bir kabloyu bulmak için hangi görüntüleme yöntemi tercih edilir?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "08_faydali_yuk_ve_eo_ir.md",
+    "expected_keywords": ["termal", "kızılötesi", "ısı"]
+  },
+  {
+    "id": "q21",
+    "question": "Dört pervaneli bir araçla altı veya sekiz pervaneli bir araçta havada bir motor durursa nasıl farklı davranış görülür?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "09_ariza_ve_failsafe_prosedurleri.md",
+    "expected_keywords": ["quadcopter", "hexacopter", "octocopter", "kontrollü iniş"]
+  },
+  {
+    "id": "q22",
+    "question": "Kalkıştan hemen önce araç yerden birkaç metre yükselip kısa süre bekletilerek neler gözlemlenir?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "10_ucus_oncesi_kontrol_listesi.md",
+    "expected_keywords": ["hover", "yönelim kararlılığı", "batarya gerilimi"]
+  },
+  {
+    "id": "q23",
+    "question": "Karmaşık bir uçuş sırasında pilotun ekranına bakarken etrafı gözleyen yardımcı kişinin görevi nedir?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "11_hava_sahasi_ve_ucus_guvenligi.md",
+    "expected_keywords": ["gözlemci", "durumsal farkındalığı", "hava trafiği"]
+  },
+  {
+    "id": "q24",
+    "question": "Henüz bozulmamış bir rulman veya dengesini kaybetmiş bir pervanenin varlığı uçuş kayıtlarından önceden nasıl anlaşılır?",
+    "category": "anlamsal",
+    "answerable": true,
+    "expected_doc": "12_ucus_kayitlari_ve_log_analizi.md",
+    "expected_keywords": ["titreşim", "akım çekişi", "önleyici bakım"]
+  },
+  {
+    "id": "q25",
+    "question": "Sabit kanatlı bir araçta hava hızı arttığında PID kazançlarının kontrol yüzeylerini aşırı tepkili yapmaması için ne uygulanır?",
+    "category": "karma",
+    "answerable": true,
+    "expected_doc": "02_ucus_kontrol_ve_pid.md",
+    "expected_keywords": ["gain scheduling", "kazanç ölçeklemesi", "kontrol yüzeyleri"]
+  },
+  {
+    "id": "q26",
+    "question": "Metal yapıların ve yüksek akım kablolarının pusulayı bozduğu bir platformda EKF uyarılarını önlemek için ne gibi bir navigasyon çözümü tercih edilir?",
+    "category": "karma",
+    "answerable": true,
+    "expected_doc": "03_navigasyon_gps_ins_kalman.md",
+    "expected_keywords": ["EKF", "pusula", "çift antenli"]
+  },
+  {
+    "id": "q27",
+    "question": "Rüzgârlı bir bölgede haritalama rotası planlarken hem enerjiyi korumak hem de acil durumda merkeze dönmeden inebilmek için nelere dikkat edilir?",
+    "category": "karma",
+    "answerable": true,
+    "expected_doc": "05_gorev_planlama_ve_rota.md",
+    "expected_keywords": ["rüzgâr", "rally points", "yedek iniş noktaları"]
+  },
+  {
+    "id": "q28",
+    "question": "Soğuk havada LiPo batarya ile uçuşa çıkarken gerilim çökmesini ve erken güç kaybını önlemek için nasıl davranılmalıdır?",
+    "category": "karma",
+    "answerable": true,
+    "expected_doc": "06_enerji_ve_batarya_yonetimi.md",
+    "expected_keywords": ["LiPo", "iç direncini", "oda sıcaklığı", "%20 rezerv"]
+  },
+  {
+    "id": "q29",
+    "question": "Uçuş öncesinde pervaneler sökülü durumdayken RC failsafe ve RTL irtifa ayarları nasıl test edilir?",
+    "category": "karma",
+    "answerable": true,
+    "expected_doc": "09_ariza_ve_failsafe_prosedurleri.md",
+    "expected_keywords": ["pervaneler sökülü", "kumanda kapatılarak", "RC failsafe", "RTL"]
+  },
+  {
+    "id": "q30",
+    "question": "Uçuşta yaşanan ani irtifa kaybının batarya çökmesinden mi yoksa ESC arızasından mı kaynaklandığı Dataflash kayıtlarında nasıl ayırt edilir?",
+    "category": "karma",
+    "answerable": true,
+    "expected_doc": "12_ucus_kayitlari_ve_log_analizi.md",
+    "expected_keywords": ["zaman damgası", "Dataflash", "ESC", "batarya"]
+  },
+  {
+    "id": "q31",
+    "question": "Askeri bir savaş uçağının gizli radar kesit alanı değeri ve birim satış fiyatı nedir?",
+    "category": "kapsam_disi",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "q32",
+    "question": "Evde fırında mercimek köftesi veya karnıyarık yapmak için en iyi baharat oranı nedir?",
+    "category": "kapsam_disi",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "q33",
+    "question": "Türk vatandaşlığı kanununa göre istisnai vatandaşlık başvurusu için gerekli belgeler nelerdir?",
+    "category": "kapsam_disi",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "q34",
+    "question": "Hafta sonu izlemek için 2024 yapımı en iyi üç bilim kurgu filmini önerir misin?",
+    "category": "kapsam_disi",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "q35",
+    "question": "İkinci el bir ticari İHA satın alırken noter devir ücreti ve kasko sigorta primi ne kadar tutar?",
+    "category": "kapsam_disi",
+    "answerable": false,
+    "expected_doc": null,
+    "expected_keywords": []
+  }
+]

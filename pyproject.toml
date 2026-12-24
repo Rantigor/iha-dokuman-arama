@@ -1,0 +1,20 @@
+[project]
+name = "iha-dokuman-arama"
+version = "0.1.0"
+description = "Turkce IHA teknik dokumanlari icin BM25 ve yogun vektor tabanli hibrit arama sistemi"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy",
+    "rank-bm25",
+    "sentence-transformers",
+    "faiss-cpu",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
